@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1122,50:1e3a5f,100:8b5cf6&height=210&section=header&text=Muhammad%20Saqib%20Irshad&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2F%20Machine%20Learning%20Engineer&descSize=20&descAlignY=58" alt="Header" />
 
 <a href="https://github.com/msaqib0">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=5EEAD4&center=true&vCenter=true&width=700&height=50&lines=AI+Lead+%40+IoT+Citadel+(NUST);NLP+%C2%B7+Computer+Vision+%C2%B7+Deep+Learning;Few-Shot+Medical+Image+Segmentation;4+Peer-Reviewed+Publications+(Elsevier+%2B+IEEE);Exploring+LLMs+and+RAG" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=5EEAD4&center=true&vCenter=true&width=700&height=50&lines=AI+Lead+%40+IoT+Citadel+(NUST);NLP+%C2%B7+Computer+Vision+%C2%B7+Deep+Learning;Few-Shot+Medical+Image+Segmentation;5+Peer-Reviewed+Publications+(Elsevier+%2B+IEEE);Exploring+LLMs+and+RAG" alt="Typing animation" />
 </a>
 
 <p>
@@ -96,6 +96,7 @@ I'm an **AI / ML Engineer** with 3 years of experience building and deploying **
 
 ## Research Publications
 
+- **Enhancing Pollinator Conservation through AI-Based Detection and Tracking System**. *IEEE Smart Communities Conf. (HONET), 2026.*
 - **3D vision object detection for autonomous driving in fog using LiDaR**. *Simulation Modelling Practice and Theory (Elsevier), 2025.* Up to 5.27% and 8.11% gains in car and cyclist detection accuracy.
 - **Deep Learning for Precise Leaf Segmentation and Counting in Tomato and Chilli Crops**. *IEEE Smart Communities Conf., 2025.*
 - **Detection of Lead Contamination in Indus River using Computer Vision and Remote Sensing**. *IEEE Smart Communities Conf., 2025.*
